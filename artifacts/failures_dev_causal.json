@@ -1,0 +1,16 @@
+[
+  {
+    "world": "causal",
+    "seed": 100,
+    "condition": "origin_no_world_model",
+    "steps": 80,
+    "actions": "press s4|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 101,
+    "condition": "origin_no_world_model",
+    "steps": 80,
+    "actions": "press s4|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  }
+]

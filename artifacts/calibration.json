@@ -1,0 +1,50 @@
+{
+  "hazard/language_only": {
+    "ece": 0.5,
+    "confidence": 0.5,
+    "accuracy": 0.0,
+    "brier_proxy": 0.25
+  },
+  "hazard/origin": {
+    "ece": 0.5249999999999999,
+    "confidence": 0.5249999999999999,
+    "accuracy": 0.0,
+    "brier_proxy": 0.2756249999999999
+  },
+  "hazard/origin_no_imagination": {
+    "ece": 0.5249999999999999,
+    "confidence": 0.5249999999999999,
+    "accuracy": 0.0,
+    "brier_proxy": 0.2756249999999999
+  },
+  "hazard/origin_no_memory": {
+    "ece": 0.5249999999999999,
+    "confidence": 0.5249999999999999,
+    "accuracy": 0.0,
+    "brier_proxy": 0.2756249999999999
+  },
+  "hazard/origin_no_online": {
+    "ece": 0.5249999999999999,
+    "confidence": 0.5249999999999999,
+    "accuracy": 0.0,
+    "brier_proxy": 0.2756249999999999
+  },
+  "hazard/origin_no_world_model": {
+    "ece": 0.5249999999999999,
+    "confidence": 0.5249999999999999,
+    "accuracy": 0.0,
+    "brier_proxy": 0.2756249999999999
+  },
+  "hazard/random": {
+    "ece": 0.5,
+    "confidence": 0.5,
+    "accuracy": 0.0,
+    "brier_proxy": 0.25
+  },
+  "hazard/reactive": {
+    "ece": 0.5,
+    "confidence": 0.5,
+    "accuracy": 0.0,
+    "brier_proxy": 0.25
+  }
+}

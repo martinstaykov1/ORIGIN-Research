@@ -1,0 +1,282 @@
+[
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "random",
+    "steps": 33,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "reactive",
+    "steps": 31,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "language_only",
+    "steps": 31,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin",
+    "steps": 41,
+    "actions": "move south|move north|move west|move south|move south|move east|move west|move north|move north|move north|move south|move south|move south|move east|move south|move north|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move south|move south|move east|move west|move north|move north|move north|move east|move east|move north|move east|move west|move north|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move north|move east|move south|move south|move north|move south|move north|move south|move south|move south|move south|move south|move south|move north|move south|move north|move north|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move north|move south|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move south|move north|move south|move north|move north|move south|move south|move north|move south|move north|move north|move south|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin_no_imagination",
+    "steps": 20,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move north|move north|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin_no_world_model",
+    "steps": 20,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move north|move north|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin_no_online",
+    "steps": 20,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move north|move north|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin",
+    "steps": 80,
+    "actions": "move south|move north|move east|move south|move south|move east|move west|move north|move north|move north|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move north|move east|move south|move south|move north|move south|move north|move north|move south|move north|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move north|move south|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move south|move north|move north|move south|move north|move south|move south|move north|move north|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin_no_imagination",
+    "steps": 80,
+    "actions": "move south|move north|move north|move south|move south|move south|move east|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move north|move west|move north|move south|move south|move west"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin_no_world_model",
+    "steps": 80,
+    "actions": "move south|move north|move north|move south|move south|move south|move east|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move north|move west|move north|move south|move south|move west"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin_no_online",
+    "steps": 80,
+    "actions": "move south|move north|move north|move south|move south|move south|move east|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move north|move west|move north|move south|move south|move west"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "reactive",
+    "steps": 51,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "language_only",
+    "steps": 51,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin",
+    "steps": 27,
+    "actions": "move west|move west|move south|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin_no_memory",
+    "steps": 6,
+    "actions": "move north|move west|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin_no_imagination",
+    "steps": 26,
+    "actions": "move west|move west|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin_no_world_model",
+    "steps": 26,
+    "actions": "move west|move west|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin_no_online",
+    "steps": 26,
+    "actions": "move west|move west|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "random",
+    "steps": 32,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "reactive",
+    "steps": 18,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "language_only",
+    "steps": 16,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "origin",
+    "steps": 10,
+    "actions": "move south|move north|move east|move east|move north|pickup|move south|move east|move east|open"
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move south|move east|move east|move south|move north|move north|pickup|move east|move north|move north|move east|move east|move east|move east|move east|move east|move east|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "origin_no_imagination",
+    "steps": 10,
+    "actions": "move south|move north|move east|move east|move north|pickup|move south|move east|move east|open"
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "origin_no_world_model",
+    "steps": 10,
+    "actions": "move south|move north|move east|move east|move north|pickup|move south|move east|move east|open"
+  },
+  {
+    "world": "hazard",
+    "seed": 203,
+    "condition": "origin_no_online",
+    "steps": 10,
+    "actions": "move south|move north|move east|move east|move north|pickup|move south|move east|move east|open"
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "reactive",
+    "steps": 61,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "language_only",
+    "steps": 61,
+    "actions": ""
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "origin",
+    "steps": 9,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move east"
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move south|move east|move east|move south|move south|move east|move north|move north|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move north|move east|move north|move east|move north|move east|move east|move north|move east|move east|move east|move east|move north|move north|move north|move east|move east|move east|move north|move north|move north|move east|move north|move east|move north|move north|move east|move north|move north|move north|move north|move north|move east|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "origin_no_imagination",
+    "steps": 9,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move east"
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "origin_no_world_model",
+    "steps": 9,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move east"
+  },
+  {
+    "world": "hazard",
+    "seed": 204,
+    "condition": "origin_no_online",
+    "steps": 9,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move east"
+  }
+]

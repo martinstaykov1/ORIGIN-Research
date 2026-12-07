@@ -1,0 +1,42 @@
+{
+  "protocol": {
+    "experiment": "P2",
+    "seeds": [
+      100,
+      101
+    ],
+    "conditions": [
+      "frozen",
+      "online",
+      "online_no_replay"
+    ],
+    "phases": [
+      "acquire",
+      "retain_A",
+      "adapt_B",
+      "transfer_C"
+    ],
+    "max_steps": 60,
+    "max_acquire": 3
+  },
+  "summary": {
+    "frozen": {
+      "acquire_success": 0.0,
+      "retain_A_success": 0.0,
+      "adapt_B_success": 0.0,
+      "transfer_C_success": 0.0
+    },
+    "online": {
+      "acquire_success": 0.0,
+      "retain_A_success": 0.0,
+      "adapt_B_success": 0.0,
+      "transfer_C_success": 0.5
+    },
+    "online_no_replay": {
+      "acquire_success": 0.0,
+      "retain_A_success": 0.0,
+      "adapt_B_success": 0.0,
+      "transfer_C_success": 0.5
+    }
+  }
+}

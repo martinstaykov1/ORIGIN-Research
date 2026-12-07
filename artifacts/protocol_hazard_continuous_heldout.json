@@ -1,0 +1,79 @@
+{
+  "seed_splits": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "dev": [
+      100,
+      101
+    ],
+    "heldout": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ]
+  },
+  "worlds": [
+    "hazard"
+  ],
+  "conditions": [
+    "origin",
+    "origin_no_imagination"
+  ],
+  "max_steps": 80,
+  "budget": {
+    "max_steps": 80,
+    "max_plan_rollouts": 32,
+    "max_memory_retrievals": 8,
+    "max_world_model_updates": 400
+  },
+  "planner": {
+    "max_depth": 3,
+    "branching": 4,
+    "max_rollouts": 32,
+    "uncertainty_penalty": 0.5,
+    "score_threshold": 0.5,
+    "hazard_penalty": 1.5,
+    "energy_penalty": 0.8
+  },
+  "world_model": {
+    "ensemble_size": 3,
+    "hidden": 64,
+    "lr": 0.01,
+    "batch_size": 32,
+    "replay_capacity": 4000,
+    "train_steps_per_update": 4
+  },
+  "lm_config": {
+    "d_model": 128,
+    "n_layers": 4,
+    "n_heads": 4,
+    "d_ff": 256,
+    "max_len": 96,
+    "dropout": 0.0,
+    "batch_size": 64,
+    "lr": 0.0003,
+    "weight_decay": 0.01,
+    "steps": 700,
+    "eval_every": 100,
+    "warmup": 40,
+    "corpus_train": 12000,
+    "corpus_dev": 1200,
+    "corpus_test": 1200,
+    "seed": 0
+  },
+  "digest": "a0ce1a05ef78d302",
+  "seeds": [
+    200,
+    201,
+    202,
+    203,
+    204
+  ]
+}

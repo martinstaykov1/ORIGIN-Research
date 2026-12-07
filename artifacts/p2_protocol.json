@@ -1,0 +1,20 @@
+{
+  "experiment": "P2",
+  "seeds": [
+    100,
+    101
+  ],
+  "conditions": [
+    "frozen",
+    "online",
+    "online_no_replay"
+  ],
+  "phases": [
+    "acquire",
+    "retain_A",
+    "adapt_B",
+    "transfer_C"
+  ],
+  "max_steps": 60,
+  "max_acquire": 3
+}

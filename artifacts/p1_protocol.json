@@ -1,0 +1,24 @@
+{
+  "experiment": "P1",
+  "seeds": [
+    300,
+    301,
+    302,
+    303,
+    304
+  ],
+  "tasks": [
+    "gridnav_v2",
+    "multistep_v2",
+    "causal_v2"
+  ],
+  "conditions": [
+    "random",
+    "reactive",
+    "memory_only",
+    "model_1step",
+    "model_multistep"
+  ],
+  "max_steps": 80,
+  "amendment": "planner forward passes measured, not hard-capped at 2x; env steps, updates and seeds matched"
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "random",
+    "steps": 12,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "reactive",
+    "steps": 10,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "language_only",
+    "steps": 10,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "origin_no_memory",
+    "steps": 2,
+    "actions": "move east|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "origin_no_memory",
+    "steps": 6,
+    "actions": "move west|move south|move west|move west|move west|move north"
+  },
+  {
+    "world": "relations",
+    "seed": 101,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move east|move east|move west|move west|move west|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move east|move south|move west|move west|move west|move west|move west|move west|move west|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south"
+  }
+]

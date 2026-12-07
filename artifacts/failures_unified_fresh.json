@@ -1,0 +1,751 @@
+[
+  {
+    "world": "gridnav",
+    "seed": 300,
+    "condition": "unified_no_memory",
+    "steps": 16,
+    "actions": "move north|move north|move north|move north|move east|move north|move north|move north|move north|move north|move east|move east|move west|move west|move west|move west"
+  },
+  {
+    "world": "gridnav",
+    "seed": 300,
+    "condition": "unified_no_imagination",
+    "steps": 17,
+    "actions": "move north|move north|move north|move north|move east|move north|move north|pickup|move east|move east|pickup|move north|move north|move north|move north|move north|move south"
+  },
+  {
+    "world": "gridnav",
+    "seed": 300,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 301,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move south|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 301,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move south|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 301,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move south|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 301,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|move west|move north|pickup|move east|move south|move east|pickup|move west|move east|move east|move north|move north|move south|move north|pickup|move west|move north|move east|move west|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east|move south|move east|move north|move west|move west|move east"
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|move north|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup"
+  },
+  {
+    "world": "gridnav",
+    "seed": 302,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "random",
+    "steps": 23,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move west|move west|move west|move west|move west|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move north|move north|move north|move north|move north|move west|move north|move north|move west|move north|move north|move north|move north|move west|move west|move north|move north|move north|move north|move west|move west|move north|move north|move north|move west|move north|move west|move north|move west|move north|move west"
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move west|move west|move west|move west|move west|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move north|move north|move north|move north|move north|move west|move north|move north|move west|move north|move north|move north|move north|move west|move west|move north|move north|move north|move north|move west|move west|move north|move north|move north|move west|move north|move west|move north|move west|move north|move west"
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|move west|move south|move north|move south|pickup|move east|move west|move west|move south|move east|move north|move south|pickup|move south|move north|move west|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "move west|move west|move west|move west|move west|move north|move north|move west|move west|pickup|move west|move west|move west|move west|move west|move west|move west|move north|move west|move west|move north|move west|move west|move west|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|move west|move west|move west|move west|pickup|pickup|pickup|pickup|pickup|pickup|move west|move west|pickup|pickup|move west|pickup|pickup|pickup|pickup|pickup|pickup|pickup|move west|pickup|pickup|pickup|pickup|move west|pickup|move west|move north|move north|move west|move north|pickup|move west|pickup|pickup|move west|pickup|pickup|pickup|move west|move west|pickup|move west|pickup|pickup"
+  },
+  {
+    "world": "gridnav",
+    "seed": 303,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west"
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "random",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "reactive",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "language_only",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "unified",
+    "steps": 1,
+    "actions": "move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "unified_no_memory",
+    "steps": 1,
+    "actions": "move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|move west|move south|move north|move south|pickup|move east|move west|move west|move south|move east|move north|move east|move west|move east|move west|move south|move north|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west|move south|move north|move north|move south|move east|move west"
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "unified_no_imagination",
+    "steps": 1,
+    "actions": "move north"
+  },
+  {
+    "world": "gridnav",
+    "seed": 304,
+    "condition": "unified_no_online",
+    "steps": 1,
+    "actions": "move north"
+  },
+  {
+    "world": "relations",
+    "seed": 301,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "relations",
+    "seed": 301,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "pick o2|pick o3|pick o1|pick o3|pick o0|pick o3|pick o4|pick o4|pick o3|pick o1|pick o1|pick o1|pick o4|pick o4|pick o3|pick o3|pick o3|pick o4|pick o3|pick o3|pick o3|pick o3|pick o1|pick o1|pick o4|pick o4|pick o4|pick o0|pick o0|pick o4|pick o4|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o4|pick o0|pick o0|pick o0|pick o4|pick o0|pick o0|pick o0|pick o4|pick o4|pick o4|pick o4|pick o4|pick o0|pick o4|pick o0|pick o4|pick o0|pick o0|pick o4|pick o4|pick o4|pick o4|pick o0|pick o0|pick o1|pick o3|pick o4|pick o4|pick o0|pick o3|pick o3|pick o3|pick o3|pick o4|pick o0|pick o0"
+  },
+  {
+    "world": "relations",
+    "seed": 301,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "pick o2|pick o3|pick o1|pick o3|pick o0|pick o3|pick o4|pick o4|pick o3|pick o1|pick o1|pick o1|pick o4|pick o4|pick o3|pick o3|pick o3|pick o4|pick o3|pick o3|pick o3|pick o3|pick o1|pick o1|pick o4|pick o4|pick o4|pick o0|pick o0|pick o4|pick o4|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o4|pick o0|pick o0|pick o0|pick o4|pick o0|pick o0|pick o0|pick o4|pick o4|pick o4|pick o4|pick o4|pick o0|pick o4|pick o0|pick o4|pick o0|pick o0|pick o4|pick o4|pick o4|pick o4|pick o0|pick o0|pick o1|pick o3|pick o4|pick o4|pick o0|pick o3|pick o3|pick o3|pick o3|pick o4|pick o0|pick o0"
+  },
+  {
+    "world": "relations",
+    "seed": 301,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pick o1|place o1 left o3|pick o4|place o4 left o3|pick o3|place o3 near o4|pick o4|place o4 left o3|pick o3|place o3 left o0|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|place o4 left o2|pick o4|pick o2|place o4 left o2|pick o4|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o0|pick o2|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o0|pick o2|pick o2|pick o0|pick o0|pick o0|pick o2|pick o2|pick o0|pick o0|pick o2|pick o2|pick o2|pick o0|pick o0|pick o2|pick o2|pick o0|pick o0|pick o0|pick o2|pick o2|pick o0|pick o0"
+  },
+  {
+    "world": "relations",
+    "seed": 301,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "pick o2|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3"
+  },
+  {
+    "world": "relations",
+    "seed": 302,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "pick o0|pick o2|pick o2|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o4|pick o2|pick o2|pick o3|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o3|pick o4|pick o3|pick o2|pick o2|pick o4|pick o3|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o4|pick o3|pick o4|pick o4|pick o3|pick o4|pick o3|pick o4|pick o3|pick o4|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o2|pick o3|pick o2|pick o3|pick o4|pick o2|pick o2|pick o4|pick o2|pick o2|pick o4|pick o3|pick o3|pick o2|pick o3|pick o3|pick o2|pick o4|pick o3|pick o4|pick o2|pick o4|pick o3|pick o2|pick o2"
+  },
+  {
+    "world": "relations",
+    "seed": 302,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "pick o0|pick o2|pick o2|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o4|pick o2|pick o2|pick o3|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o3|pick o4|pick o3|pick o2|pick o2|pick o4|pick o3|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o4|pick o3|pick o4|pick o4|pick o3|pick o4|pick o3|pick o4|pick o3|pick o4|pick o3|pick o4|pick o2|pick o2|pick o4|pick o3|pick o2|pick o3|pick o2|pick o3|pick o2|pick o3|pick o4|pick o2|pick o2|pick o4|pick o2|pick o2|pick o4|pick o3|pick o3|pick o2|pick o3|pick o3|pick o2|pick o4|pick o3|pick o4|pick o2|pick o4|pick o3|pick o2|pick o2"
+  },
+  {
+    "world": "relations",
+    "seed": 302,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "pick o0|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2|pick o2"
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "pick o0|pick o3|pick o3|pick o3|pick o3|pick o3|pick o1|pick o2|pick o1|pick o4|pick o1|pick o1|pick o2|pick o4|pick o2|pick o2|pick o1|pick o1|pick o2|pick o4|pick o4|pick o2|pick o1|pick o2|pick o4|pick o1|pick o1|pick o4|pick o1|pick o4|pick o4|pick o2|pick o4|pick o2|pick o2|pick o1|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o2|pick o4|pick o1|pick o1|pick o4|pick o4|pick o2|pick o2|pick o4|pick o4|pick o4|pick o4"
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "pick o0|pick o3|pick o3|pick o3|pick o3|pick o3|pick o1|pick o2|pick o1|pick o4|pick o1|pick o1|pick o2|pick o4|pick o2|pick o2|pick o1|pick o1|pick o2|pick o4|pick o4|pick o2|pick o1|pick o2|pick o4|pick o1|pick o1|pick o4|pick o1|pick o4|pick o4|pick o2|pick o4|pick o2|pick o2|pick o1|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o2|pick o4|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o4|pick o4|pick o4|pick o2|pick o4|pick o4|pick o2|pick o2|pick o4|pick o1|pick o1|pick o4|pick o4|pick o2|pick o2|pick o4|pick o4|pick o4|pick o4"
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pick o4|place o4 inside o3|pick o0|place o4 left o0|pick o3|pick o4|place o3 right o0|pick o1|place o1 near o4|pick o2|place o2 left o0|pick o0|place o0 inside o1|pick o2|place o0 left o4|pick o0|place o0 near o2|pick o1|place o1 inside o2|place o1 right o0|pick o1|place o1 near o4|pick o1|place o1 right o0|pick o0|place o0 near o4|pick o0|place o0 left o2|pick o0|place o0 near o3|pick o3|place o3 near o1|pick o3|place o3 near o4|pick o3|place o3 inside o2|place o3 left o4|pick o0|pick o2|place o0 right o3|pick o1|pick o0|place o1 right o4|pick o0|pick o4|place o0 inside o1|pick o3|pick o1|pick o2|place o0 right o1|pick o0|place o0 right o3|pick o0|place o0 right o3|pick o0|place o0 right o4|pick o0|place o0 near o2|pick o0|place o0 right o2|pick o0|place o0 near o2|pick o0|place o0 near o3|pick o2|pick o1|pick o3|place o2 right o1|pick o1|pick o4|place o1 left o4|pick o3|place o3 inside o2|place o3 near o4|pick o3|pick o0|place o3 inside o4|place o3 left o0|pick o4|place o4 right o2"
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pick o0|place o0 left o3|pick o0|place o0 right o2|pick o3|pick o4|pick o1|pick o0|pick o0|pick o0|pick o0|place o3 near o1|pick o0|place o0 near o3|pick o0|place o0 left o1|pick o1|place o1 left o4|pick o1|place o1 inside o4|pick o1|place o1 near o4|pick o4|pick o2|pick o3|place o4 right o2|pick o4|pick o1|pick o1|place o4 left o2|pick o0|place o0 right o2|pick o0|place o0 right o2|pick o0|place o0 near o3|pick o0|place o0 near o3|pick o0|place o0 near o3|pick o0|place o0 right o2|pick o0|place o0 near o3|pick o0|place o0 near o3|pick o0|place o0 near o3|pick o0|place o0 near o3|pick o0|place o0 near o1|pick o0|place o0 near o3|pick o0|place o0 near o1|pick o0|place o0 near o3|pick o0|place o0 near o1|pick o0|place o0 right o1|pick o0|place o0 right o1|pick o0|pick o2|pick o2|place o0 left o1|pick o0|place o0 left o1|pick o0|place o0 left o1|pick o0|pick o4|pick o4|pick o4|pick o4|pick o4|pick o4|pick o4"
+  },
+  {
+    "world": "relations",
+    "seed": 303,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "pick o0|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3"
+  },
+  {
+    "world": "relations",
+    "seed": 304,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "pick o0|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o1|pick o3|pick o3|pick o3|pick o3|pick o1|pick o1|pick o1|pick o1|pick o3|pick o3|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o3|pick o1|pick o1|pick o1|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3"
+  },
+  {
+    "world": "relations",
+    "seed": 304,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "pick o0|place o0 near o2|pick o0|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o3|pick o1|pick o3|pick o3|pick o3|pick o2|pick o1|pick o3|pick o3|pick o3|pick o1|pick o2|pick o2|pick o1|pick o2|pick o2|pick o1|pick o1|pick o3|pick o2|pick o1|pick o2|pick o2|pick o2|pick o2|pick o3|pick o3|pick o1|pick o2|pick o2|pick o1|pick o3|pick o1|pick o1|pick o2|pick o1|pick o2|pick o1|pick o3|pick o3|pick o2|pick o2|pick o1|pick o1|pick o3|pick o3|pick o2|pick o3|pick o1|pick o2|pick o1|pick o3|pick o1|pick o2|pick o2|pick o1|pick o3|pick o2|pick o3|pick o3|pick o2|pick o1|pick o3"
+  },
+  {
+    "world": "relations",
+    "seed": 304,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o4|pick o0|place o0 near o4|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|pick o4|pick o4|pick o1|pick o1|pick o1|pick o4|pick o4|pick o4|pick o4|pick o1|pick o1|pick o4|pick o4|pick o4|pick o1|pick o4|pick o4|pick o1|pick o1|pick o4|pick o1|pick o1|pick o4|pick o4|pick o1|pick o1|pick o4|pick o1|pick o1|pick o1|pick o1|pick o1|pick o1|pick o4|pick o1|pick o1|pick o1|pick o4|pick o4|pick o4|pick o1|pick o1|pick o4|pick o1|pick o4|pick o4|pick o4|pick o1|pick o1|pick o1|pick o4|pick o1|pick o4|pick o4|pick o4|pick o1|pick o4|pick o1|pick o4|pick o4|pick o1|pick o4|pick o1|pick o1|pick o4"
+  },
+  {
+    "world": "relations",
+    "seed": 304,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "pick o0|pick o3|place o0 near o2|pick o0|pick o3|place o0 near o4|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2|pick o0|place o0 near o2"
+  },
+  {
+    "world": "causal",
+    "seed": 300,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "press s3|press s3|press s3|press s0|press s2|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s0|press s0|press s0|press s3|press s3|press s0|press s1|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s1|press s1|press s0|press s0|press s1|press s1|press s1|press s0|press s1|press s1|press s1|press s1|press s1|press s1|press s3|press s1|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 300,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "press s4|press s4|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s0|press s0|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 300,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4"
+  },
+  {
+    "world": "causal",
+    "seed": 300,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "press s3|press s3|press s4|press s3|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4"
+  },
+  {
+    "world": "causal",
+    "seed": 301,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "press s1|press s1|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 301,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "press s1|press s1|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 301,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "go to goal|go to goal|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 301,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1"
+  },
+  {
+    "world": "causal",
+    "seed": 302,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "press s0|press s0|press s1|press s0|press s0|press s0|press s0|press s0|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 302,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "press s0|press s0|press s1|press s0|press s0|press s0|press s0|press s0|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 302,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "press s0|press s0|press s1|press s0|press s4|press s0|press s0|press s1|press s0|press s0|press s0|press s4|press s0|press s0|press s0|press s4|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s0|press s4|press s4|press s4|press s4|press s0|press s0|press s4|press s4|press s4|press s0|press s4|press s0|press s4|press s0|press s4|press s4|press s4|press s0|press s4|press s4"
+  },
+  {
+    "world": "causal",
+    "seed": 302,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 303,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "press s1|press s1|press s1|press s2|press s2|press s2|press s2|press s2|press s2|press s1|press s0|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s0|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1"
+  },
+  {
+    "world": "causal",
+    "seed": 303,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "press s1|press s1|press s1|press s2|press s2|press s2|press s2|press s2|press s2|press s1|press s0|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s0|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1"
+  },
+  {
+    "world": "causal",
+    "seed": 303,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "go to goal|go to goal|go to goal|press s2|go to goal|press s2|go to goal|go to goal|press s2|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|press s0|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|press s0|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|press s4|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|press s0|press s0|press s0|press s0|press s0|press s4|press s4|press s4|press s4|press s4|press s2|press s4|press s4|press s4|press s4|press s4|press s4|press s4|press s4"
+  },
+  {
+    "world": "causal",
+    "seed": 303,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|press s1|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal|go to goal"
+  },
+  {
+    "world": "causal",
+    "seed": 304,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "press s0|press s0|press s2|press s0|press s0|press s2|press s0|press s2|press s2|press s2|press s3|press s2|press s2|press s2|press s2|press s2|press s0|press s2|press s2|press s2|press s2|press s2|press s2|press s2|press s2|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 304,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "press s0|press s0|press s2|press s0|press s0|press s2|press s0|press s2|press s2|press s2|press s3|press s2|press s2|press s2|press s2|press s2|press s0|press s2|press s2|press s2|press s2|press s2|press s2|press s2|press s2|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 304,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "press s0|press s0|press s2|press s0|press s4|press s2|press s2|press s4|press s2|press s2|press s2|press s2|press s2|press s0|press s0|press s0|press s2|press s2|press s0|press s0|press s0|press s0|press s0|press s0|press s4|press s4|press s4|press s2|press s2|press s4|press s2|press s2|press s4|press s0|press s0|press s4|press s4|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s4|press s0|press s0|press s4|press s4|press s0|press s0|press s0|press s0|press s0|press s4|press s4|press s0|press s0|press s0|press s4|press s0|press s0|press s0|press s4|press s0|press s0|press s0"
+  },
+  {
+    "world": "causal",
+    "seed": 304,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0|press s0"
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move west|move north|move north|move north|move north|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move west|move west|move north|move north|move north|move north|move east|move north|move east|move east|move east|move east|move east|move south|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|press|move north|move west|move west|move west|move south|move west|open|move east|move west|press|pickup|move west|move north|move north|pickup|move east|move south|press|move north|move east|move south|move west|move west|move north|move north|move east|open|move south|move south|move west|move north|move north|move east|move north|move west|move east|move east|press|pickup|move south|move west|move west|move north|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south|move west|move north|move east|move south"
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pickup|pickup|pickup|pickup|pickup|move north|pickup|press|pickup|press|move north|pickup|pickup|press|press|press|press|press|press|press|pickup|press|pickup|pickup|press|press|press|press|press|press|press|pickup|pickup|press|pickup|press|press|press|press|press|pickup|pickup|press|press|press|press|pickup|pickup|pickup|press|press|pickup|press|press|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|press|pickup|pickup|pickup|press|press|pickup|pickup|pickup|press|pickup|pickup|pickup|press|pickup|pickup|press|press"
+  },
+  {
+    "world": "multistep",
+    "seed": 300,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move south|move east|pickup|move north|move north|move north|move north|move south|move south|move south|move east|move east|move north|move north|move north|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move south|move east|move west|move south|move south|move south|move north|move south|move north|move north|move north|move south|move south|move south|move north|move south|move south|move north|move south|move north|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north"
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north"
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "move south|move east|pickup|pickup|press|move north|move west|move west|pickup|move south|move west|open|move east|move west|press|press|move north|move south|pickup|move east|move south|open|press|move north|move west|open|move south|open|move north|move east|move east|move west|pickup|open|move east|move west|move east|move west|move west|move east|move east|move west|move west|move east|move east|move west|move west|move east|move east|move west|move south|move north|move west|move east|move east|move west|move south|move north|move west|move east|move east|move west|move south|move north|move west|move east|move east|move west|move south|move north|move west|move east|move east|move west|move south|move north|move west|move east|move east|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 301,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move south|move east|pickup|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "origin",
+    "steps": 80,
+    "actions": "move east|move south|move south|move south|move west|move south|move west|move west|move west|move west|move west|move north|move north|move north|move east|move north|move west|move south|move south|move south|move south|move east|move south|move south|move north|move east|move east|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move west|move north|move north|move north|move north|move north|move east|move east|move south|move east|move east|move east|move east|move east|move west|move east|move west|move west|move west|move west|move west|move west|move west|move west|move west|move east|move east|move east|move east|move east|move east|move west|move east|move south|move south|move south|move east|move west|move south|move south|move west|move south|move north"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move west|move west|move west|move north|move north|move north|move north|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move west|move west|move west|move north|move north|move north|move north|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move north|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|press|move north|open|move east|move west|move east|press|move east|move north|open|move south|move north|pickup|move south|move north|move south|move north|move south|move north|move south|move north|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north|move west|move east|move south|move north"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "press|press|open|open|move east|press|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 302,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move west|move west|move west|move west|move west|move east|move south|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move east|move east|move west|move east|move south|move east|move west|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west|move east|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move east|move east|move west|move east|move south|move east|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|press|move north|move north|move east|pickup|move west|move west|pickup|move south|move west|press|move east|pickup|move north|move west|move south|move east|move south|pickup|move east|move south|move north|move south|move west|move south|open|move north|move west|pickup|move west|move north|move east|move south|move west|press|move east|press|open|move north|move south|move south|move north|move east|move west|move south|move north|move east|move west|move south|move north|move east|move west|move south|move north|move west|open|move south|move north|move south|move west|open|move south|move south|move west|press|pickup|open|move east|move north|move east|move south|move south|move north|move south|pickup|move east|press|open|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "pickup|press|move south|open|move south|press|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|pickup|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press|press"
+  },
+  {
+    "world": "multistep",
+    "seed": 303,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "unified",
+    "steps": 80,
+    "actions": "move west|move east|move south|move east|move east|move north|move east|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move east|move east|move east|move east|move east|move east|move east|move east|move north|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move east|move north|move north|move east|move east|move north|move north|move north|move east|move north|move north|move north|move east|move north|move north|move north|move east|move north|move north|move east|move north|move north|move north|move north|move north|move east|move north|move north|move north|move east|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "unified_no_memory",
+    "steps": 80,
+    "actions": "move west|move east|move south|move east|move east|move north|move east|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move east|move east|move east|move east|move east|move east|move east|move east|move north|move east|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move north|move east|move north|move north|move east|move east|move north|move north|move north|move east|move north|move north|move north|move east|move north|move north|move north|move east|move north|move north|move east|move north|move north|move north|move north|move north|move east|move north|move north|move north|move east|move east"
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "unified_no_world_model",
+    "steps": 80,
+    "actions": "pickup|press|move north|move west|pickup|open|press|move south|move west|press|move east|pickup|move north|move north|open|move west|move south|move east|move east|press|move north|move south|move east|open|move north|move south|press|pickup|move south|move west|move west|move east|open|pickup|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move south|move north|move north|move south|move west|move east|move south|move north|move north|move south|move west|move east|move south|move north|move north|move south|move east|move west|move west|move east|move south|move north|move north|move south|move east|move west|move west|move east|move south|move north|move north|move south|move east|move west"
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "unified_no_imagination",
+    "steps": 80,
+    "actions": "move west|press|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "multistep",
+    "seed": 304,
+    "condition": "unified_no_online",
+    "steps": 80,
+    "actions": "move west|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east|move east"
+  }
+]

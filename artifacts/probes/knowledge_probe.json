@@ -1,0 +1,517 @@
+{
+  "lm_fact_probe": {
+    "n_worlds": 12,
+    "records": [
+      {
+        "seed": 700,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "green",
+        "p_true": 0.3515277422669627,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 1,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.6451344185083835
+      },
+      {
+        "seed": 701,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "yellow",
+        "p_true": 0.00029657421617912356,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 3,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.6451344185083835
+      },
+      {
+        "seed": 702,
+        "prompt": "FACT: the target key is",
+        "kind": "key",
+        "truth": "orange",
+        "p_true": 0.7294578923973062,
+        "candidates": {
+          "red": 2.4861274896645205e-06,
+          "blue": 0.00493459582133428,
+          "green": 0.2635901461781014,
+          "yellow": 0.0020111542691009813,
+          "purple": 3.725206667538699e-06,
+          "orange": 0.7294578923973062
+        },
+        "top1": "orange",
+        "top1_correct": true,
+        "rank_true": 0,
+        "entropy": 0.6203466920208165,
+        "p_max_other": 0.2635901461781014
+      },
+      {
+        "seed": 703,
+        "prompt": "FACT: the target key is",
+        "kind": "key",
+        "truth": "blue",
+        "p_true": 0.00493459582133428,
+        "candidates": {
+          "red": 2.4861274896645205e-06,
+          "blue": 0.00493459582133428,
+          "green": 0.2635901461781014,
+          "yellow": 0.0020111542691009813,
+          "purple": 3.725206667538699e-06,
+          "orange": 0.7294578923973062
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 2,
+        "entropy": 0.6203466920208165,
+        "p_max_other": 0.7294578923973062
+      },
+      {
+        "seed": 704,
+        "prompt": "FACT: the target gem is",
+        "kind": "gem",
+        "truth": "blue",
+        "p_true": 0.0038452876238811483,
+        "candidates": {
+          "red": 2.11533954433108e-06,
+          "blue": 0.0038452876238811483,
+          "green": 0.04824816970928315,
+          "yellow": 0.0003891718606777402,
+          "purple": 1.3047955992015655e-05,
+          "orange": 0.9475022075106216
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 2,
+        "entropy": 0.22196764470744637,
+        "p_max_other": 0.9475022075106216
+      },
+      {
+        "seed": 705,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "orange",
+        "p_true": 0.6451344185083835,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": true,
+        "rank_true": 0,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.3515277422669627
+      },
+      {
+        "seed": 706,
+        "prompt": "FACT: the target key is",
+        "kind": "key",
+        "truth": "orange",
+        "p_true": 0.7294578923973062,
+        "candidates": {
+          "red": 2.4861274896645205e-06,
+          "blue": 0.00493459582133428,
+          "green": 0.2635901461781014,
+          "yellow": 0.0020111542691009813,
+          "purple": 3.725206667538699e-06,
+          "orange": 0.7294578923973062
+        },
+        "top1": "orange",
+        "top1_correct": true,
+        "rank_true": 0,
+        "entropy": 0.6203466920208165,
+        "p_max_other": 0.2635901461781014
+      },
+      {
+        "seed": 707,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "orange",
+        "p_true": 0.6451344185083835,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": true,
+        "rank_true": 0,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.3515277422669627
+      },
+      {
+        "seed": 708,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "orange",
+        "p_true": 0.6451344185083835,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": true,
+        "rank_true": 0,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.3515277422669627
+      },
+      {
+        "seed": 709,
+        "prompt": "FACT: the target sphere is",
+        "kind": "sphere",
+        "truth": "red",
+        "p_true": 1.4256892178980971e-05,
+        "candidates": {
+          "red": 1.4256892178980971e-05,
+          "blue": 0.0030231362103673182,
+          "green": 0.3515277422669627,
+          "yellow": 0.00029657421617912356,
+          "purple": 3.871905928352994e-06,
+          "orange": 0.6451344185083835
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 4,
+        "entropy": 0.670425814686293,
+        "p_max_other": 0.6451344185083835
+      },
+      {
+        "seed": 710,
+        "prompt": "FACT: the target gem is",
+        "kind": "gem",
+        "truth": "green",
+        "p_true": 0.04824816970928315,
+        "candidates": {
+          "red": 2.11533954433108e-06,
+          "blue": 0.0038452876238811483,
+          "green": 0.04824816970928315,
+          "yellow": 0.0003891718606777402,
+          "purple": 1.3047955992015655e-05,
+          "orange": 0.9475022075106216
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 1,
+        "entropy": 0.22196764470744637,
+        "p_max_other": 0.9475022075106216
+      },
+      {
+        "seed": 711,
+        "prompt": "FACT: the target gem is",
+        "kind": "gem",
+        "truth": "green",
+        "p_true": 0.04824816970928315,
+        "candidates": {
+          "red": 2.11533954433108e-06,
+          "blue": 0.0038452876238811483,
+          "green": 0.04824816970928315,
+          "yellow": 0.0003891718606777402,
+          "purple": 1.3047955992015655e-05,
+          "orange": 0.9475022075106216
+        },
+        "top1": "orange",
+        "top1_correct": false,
+        "rank_true": 1,
+        "entropy": 0.22196764470744637,
+        "p_max_other": 0.9475022075106216
+      }
+    ],
+    "mean_p_true": 0.3209528197132388,
+    "mean_p_max_other": 0.590760940800951,
+    "top1_accuracy": 0.4166666666666667,
+    "chance_accuracy": 0.16666666666666666,
+    "mean_rank_true": 1.1666666666666667,
+    "mean_entropy": 0.5457914915252123,
+    "permutation_p_value": 0.9460269865067467,
+    "permutation_null_mean": 0.3731504392747014,
+    "language_control": {
+      "prompt": "INSTRUCTION: open the",
+      "top1": "the",
+      "top1_prob": 0.9322066903114319
+    },
+    "leakage_control": "world instances are random per seed and absent from the LM corpus"
+  },
+  "agent_experience_probe": {
+    "world": "causal",
+    "seeds": [
+      200,
+      201,
+      202,
+      203,
+      204
+    ],
+    "episodes": [
+      {
+        "seed": 200,
+        "success": true,
+        "steps": 5,
+        "facts_before": 0,
+        "facts_after": 4,
+        "stored_pairs": [
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s3",
+            "d0"
+          ],
+          [
+            "s3",
+            "d1"
+          ]
+        ],
+        "true_pairs": [
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s3",
+            "d0"
+          ],
+          [
+            "s3",
+            "d1"
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "seed": 201,
+        "success": true,
+        "steps": 4,
+        "facts_before": 0,
+        "facts_after": 4,
+        "stored_pairs": [
+          [
+            "s1",
+            "d1"
+          ],
+          [
+            "s3",
+            "d1"
+          ],
+          [
+            "s3",
+            "d2"
+          ],
+          [
+            "s4",
+            "d0"
+          ]
+        ],
+        "true_pairs": [
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d1"
+          ],
+          [
+            "s3",
+            "d1"
+          ],
+          [
+            "s3",
+            "d2"
+          ],
+          [
+            "s4",
+            "d0"
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 0.8
+      },
+      {
+        "seed": 202,
+        "success": true,
+        "steps": 4,
+        "facts_before": 0,
+        "facts_after": 4,
+        "stored_pairs": [
+          [
+            "s1",
+            "d1"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s3",
+            "d0"
+          ],
+          [
+            "s4",
+            "d1"
+          ]
+        ],
+        "true_pairs": [
+          [
+            "s1",
+            "d1"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s3",
+            "d0"
+          ],
+          [
+            "s4",
+            "d1"
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "seed": 203,
+        "success": true,
+        "steps": 5,
+        "facts_before": 0,
+        "facts_after": 4,
+        "stored_pairs": [
+          [
+            "s0",
+            "d0"
+          ],
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s2",
+            "d1"
+          ]
+        ],
+        "true_pairs": [
+          [
+            "s0",
+            "d0"
+          ],
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d2"
+          ],
+          [
+            "s2",
+            "d1"
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0
+      },
+      {
+        "seed": 204,
+        "success": true,
+        "steps": 5,
+        "facts_before": 0,
+        "facts_after": 5,
+        "stored_pairs": [
+          [
+            "s0",
+            "d1"
+          ],
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d0"
+          ],
+          [
+            "s2",
+            "d0"
+          ],
+          [
+            "s3",
+            "d2"
+          ]
+        ],
+        "true_pairs": [
+          [
+            "s0",
+            "d1"
+          ],
+          [
+            "s0",
+            "d2"
+          ],
+          [
+            "s1",
+            "d0"
+          ],
+          [
+            "s2",
+            "d0"
+          ],
+          [
+            "s3",
+            "d2"
+          ]
+        ],
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    ],
+    "facts_before_mean": 0.0,
+    "facts_after_mean": 4.2,
+    "precision_mean": 1.0,
+    "recall_mean": 0.96,
+    "cross_world_precision_mean": 0.2775,
+    "within_world_precision_mean": 1.0,
+    "note": "before = fresh agent with no world experience; after = same agent at episode end"
+  }
+}

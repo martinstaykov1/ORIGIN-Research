@@ -1,0 +1,37 @@
+[
+  {
+    "world": "hazard",
+    "seed": 200,
+    "condition": "origin_no_imagination",
+    "steps": 80,
+    "actions": "move south|move north|move east|move west|move south|move south|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move north|move north|move south|move south|move west|move west|move south|move south|move north|move north|move east|move east|move north|move north|move north|move south|move south|move south|move west|move west|move south|move south|move south|move north|move north|move north|move east|move east|move north|move north|move north|move east|move west|move south|move south|move south|move south|move east|move south|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south|move north|move north|move north|move north|move east|move south|move east|pickup|move west|move west|move west|move north|move north|move west"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin",
+    "steps": 80,
+    "actions": "move south|move north|move east|move south|move south|move east|move west|move north|move north|move north|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "hazard",
+    "seed": 201,
+    "condition": "origin_no_imagination",
+    "steps": 80,
+    "actions": "move south|move north|move north|move south|move south|move south|move east|move west|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move east|move east|move east|move west|move west|move west|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move east|move east|move east|move east|move west|move west|move west|move west|move north|move north|move north|move north|move north|move east|move west|move south|move south|move south|move south|move south|move east|move east|move east|move east|move south|move east|move west|move north|move west|move north|move west|move north|move south|move south|move west"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin",
+    "steps": 80,
+    "actions": "move west|move west|move south|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north|move north|move south|move south|move south|move west|move west|move west|move west|move west|move east|move east|move east|move east|move east|move north|move north|move north|move north|move south|move south|move south|move south|move west|move west|move west|move west|move west|move west|move east|move east|move east|move east|move east|move east|move north|move north|move north|move north|move north|move south|move south|move west|move west|move west|move south|move west|move east|move north|move east|move east|move east|move north|move north"
+  },
+  {
+    "world": "hazard",
+    "seed": 202,
+    "condition": "origin_no_imagination",
+    "steps": 80,
+    "actions": "move west|move west|move east|move east|move north|move south|move west|move west|move west|move east|move east|move east|move north|move north|move south|move south|move west|move west|move west|move west|move east|move east|move east|move east|move north|move north|move north|move south|move south|move south|move west|move west|move west|move west|move west|move east|move east|move east|move east|move east|move north|move north|move north|move north|move south|move south|move south|move south|move west|move west|move west|move west|move west|move west|move east|move east|move east|move east|move east|move east|move north|move north|move north|move north|move north|move south|move south|move west|move west|move west|move south|move west|move east|move north|move east|move east|move east|move north|move north|move north"
+  }
+]

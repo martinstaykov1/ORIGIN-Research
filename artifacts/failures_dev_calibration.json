@@ -1,0 +1,135 @@
+[
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "random",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "reactive",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "language_only",
+    "steps": 3,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 100,
+    "condition": "origin_no_memory",
+    "steps": 2,
+    "actions": "move south|move east"
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "random",
+    "steps": 23,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "reactive",
+    "steps": 17,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "language_only",
+    "steps": 17,
+    "actions": ""
+  },
+  {
+    "world": "gridnav",
+    "seed": 101,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move south|move east|move west|move south|move south|move west|move west|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "relations",
+    "seed": 101,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "causal",
+    "seed": 100,
+    "condition": "origin_no_world_model",
+    "steps": 80,
+    "actions": "press s4|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "causal",
+    "seed": 101,
+    "condition": "origin_no_world_model",
+    "steps": 80,
+    "actions": "press s4|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3|press s3"
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 100,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move south|move east|move east|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south|move south"
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "random",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "reactive",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "language_only",
+    "steps": 80,
+    "actions": ""
+  },
+  {
+    "world": "multistep",
+    "seed": 101,
+    "condition": "origin_no_memory",
+    "steps": 80,
+    "actions": "move south|move east|move north|move south|move south|move south|pickup|move south|move north|move north|move north|move north|move north|move south|move south|move south|move south|move south|move south|move north|move south|move north|move north|move north|move north|move south|move north|move south|move north|move south|move south|move north|move north|move south|move south|move north|move south|move north|move north|move south|move south|move north|move south|move north|move north|move south|move south|move north|move south|move north|move north|move south|move north|move south|move north|move south|move north|move south|move north|move south|move south|move north|move south|move north|move south|move north|move north|move south|move south|move south|move north|move north|move north|move south|move north|move south|move north|move south|move north|move south"
+  }
+]

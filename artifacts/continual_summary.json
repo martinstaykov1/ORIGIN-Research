@@ -1,0 +1,170 @@
+{
+  "gridnav/random": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "gridnav/language_only": {
+    "phase0": 0.2,
+    "last_phase": 0.0,
+    "retention": 0.2,
+    "forgetting": 0.0,
+    "transfer": -0.2
+  },
+  "gridnav/origin": {
+    "phase0": 1.0,
+    "last_phase": 0.8,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.19999999999999996
+  },
+  "gridnav/origin_no_memory": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "gridnav/origin_no_online": {
+    "phase0": 1.0,
+    "last_phase": 0.8,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.19999999999999996
+  },
+  "gridnav/origin_no_world_model": {
+    "phase0": 1.0,
+    "last_phase": 0.8,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.19999999999999996
+  },
+  "relations/random": {
+    "phase0": 1.0,
+    "last_phase": 0.6,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.4
+  },
+  "relations/language_only": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "relations/origin": {
+    "phase0": 1.0,
+    "last_phase": 0.8,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.19999999999999996
+  },
+  "relations/origin_no_memory": {
+    "phase0": 1.0,
+    "last_phase": 0.8,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": -0.19999999999999996
+  },
+  "relations/origin_no_online": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "relations/origin_no_world_model": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/random": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/language_only": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/origin": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/origin_no_memory": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/origin_no_online": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "causal/origin_no_world_model": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/random": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/language_only": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/origin": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/origin_no_memory": {
+    "phase0": 0.0,
+    "last_phase": 0.0,
+    "retention": 0.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/origin_no_online": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  },
+  "multistep/origin_no_world_model": {
+    "phase0": 1.0,
+    "last_phase": 1.0,
+    "retention": 1.0,
+    "forgetting": 0.0,
+    "transfer": 0.0
+  }
+}

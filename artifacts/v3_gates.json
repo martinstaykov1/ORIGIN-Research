@@ -1,0 +1,15 @@
+{
+  "foundation": {
+    "pass": true,
+    "detail": "origin success S0/S1 min=1.00, vs frozen delta=0.75"
+  },
+  "transfer": {
+    "pass": false,
+    "detail": "not yet measured by this runner"
+  },
+  "novelty": {
+    "pass": false,
+    "detail": "not yet measured by this runner"
+  },
+  "n_seeds": 20
+}
